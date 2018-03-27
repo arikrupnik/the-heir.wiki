@@ -19,7 +19,7 @@ Description: A dumpster for the various tenants to dispose of things in.
 Examples: Junk King  
 
 ### Grill
-Scene: Family Reunion  
+Scene: Junk in the Unit, Family Reunion  
 Status: Searching  
 Description: A grill used in food prep during the resolution.  
 Examples: Webber  
