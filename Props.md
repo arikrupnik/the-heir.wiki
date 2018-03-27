@@ -9,7 +9,7 @@ Status: Searching
 Description: An anatomical skeleton disturbed during the midpoint.
 
 ### Car
-Scene: #Uncertain  
+Scene: Uncertain  
 Status: Searching  
 Description: A vehicle used to show more of Tom's hipster side. May require a second vehicle near the end to show his growth.  
 
