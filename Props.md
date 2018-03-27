@@ -18,6 +18,11 @@ Scene: [#Cat](https://github.com/arikrupnik/the-heir/blob/master/scenes/cat.foun
 Status: Searching  
 Description: A small plush cat Tom gives to a child.
 
+### Closet 
+Scene: Midpoint  
+Status: Searching  
+Description: A wardrobe or armoire to store the skeleton in.  
+
 ### Electric Fireplace
 Scene: Midpoint  
 Status: Searching  
