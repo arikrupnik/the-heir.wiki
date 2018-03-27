@@ -3,7 +3,7 @@ Will likely require Trademark Clearance.
 ### Digitizer
 Scene: Uncertain  
 Status: Searching  
-Description: A music and/or picture digitizing service for the records and photos Tom finds.  
+Description: A film and/or picture digitizing service for the home movies and photos Tom finds.  
 Examples: Scan Cafe  
 
 ### Donation Center
