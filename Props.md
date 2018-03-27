@@ -1,0 +1,29 @@
+### 8mm Projector
+Scene: Act 2  
+Status: Acquired by Tony  
+Description: An old 8mm projector that Tom uses to watch movies.  
+
+### Anatomical Skeleton
+Scene: Midpoint  
+Status: Searching  
+Description: An anatomical skeleton disturbed during the midpoint.
+
+### Car
+Scene: #Uncertain  
+Status: Searching  
+Description: A vehicle used to show more of Tom's hipster side. May require a second vehicle near the end to show his growth.  
+
+### Cat
+Scene: [#1](https://github.com/arikrupnik/the-heir/blob/master/scenes/cat.fountain)   
+Status: Searching  
+Description: A small plush cat Tom gives to a child.
+
+### Electric Fireplace
+Scene: Midpoint  
+Status: Searching  
+Description: An electric fireplace found in Tom's unit, it is disturbed during the midpoint.
+
+### Piano (preferably baby grand)
+Scene: Uncertain  
+Status: Searching  
+Description: Used by Penny, dominates her storage unit.    
