@@ -9,12 +9,12 @@ Status: Searching
 Description: An anatomical skeleton disturbed during the midpoint.
 
 ### Car
-Scene: Uncertain  
+Scene: Throughout  
 Status: Searching  
 Description: A vehicle used to show more of Tom's hipster side. May require a second vehicle near the end to show his growth.  
 
 ### Cat
-Scene: [#1](https://github.com/arikrupnik/the-heir/blob/master/scenes/cat.fountain)   
+Scene: [The Cat](https://github.com/arikrupnik/the-heir/blob/master/scenes/cat.fountain)   
 Status: Searching  
 Description: A small plush cat Tom gives to a child.
 
