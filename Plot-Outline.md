@@ -1,5 +1,3 @@
-### revision: v0.2.0
-
 ## Open
 
 TOM BLANK, 28, opens the roll-up door to his father's old storage unit and surveys his inheritance with disdain.
