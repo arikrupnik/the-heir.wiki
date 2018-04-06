@@ -1,4 +1,4 @@
-# Inheriting a storage unit full of family heirlooms forces an estranged son to confront his place in the family.
+## Inheriting a storage unit full of family heirlooms forces an estranged son to confront his place in the family.
 
 ![A Still from The Heir](https://github.com/arikrupnik/the-heir/raw/master/the-heir.jpg)
 
