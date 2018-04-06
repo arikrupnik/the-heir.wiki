@@ -1,5 +1,3 @@
-# Plot Summary
-
 ### revision: v0.2.0
 
 ## Open
