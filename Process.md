@@ -1,14 +1,8 @@
-## Inheriting a storage unit full of family heirlooms forces an estranged son to confront his place in the family.
-
 *The Heir* is an independent feature film in active development in 2018.
 In addition to what we hope is a compelling story, the project is an experiment in applying collaborative, agile methodologies to film.
 
-## TL;DR:  [Skip the methodology, read the story](https://github.com/arikrupnik/the-heir/releases/download/v0.2.0/the-heir_treatment.pdf).
-
 Agile is a common approach in software development but may be new to some filmmakers.
 The big ideas in Agile are around individuals, collaboration and espousing change.
-
-![A Still from The Heir](https://github.com/arikrupnik/the-heir/raw/master/the-heir.jpg)
 
 Filmmakers sometimes describe production as a rather linear process, like Bogart and Hepburn sailing down a series of waterfalls in *The African Queen*:
 
@@ -38,8 +32,3 @@ Our goal is to delight our audience.
 The sooner we know what our audience thinks of our work, the closer we can come to our goal.
 
 *The Heir* is a compact production we're using to validate this process.
-The story is set in one location and relies on dialog and character development.
-Target running time is 90 minutes.
-We invite you to review [the treatment](https://github.com/arikrupnik/the-heir/releases/download/v0.2.0/the-heir_treatment.pdf) and follow [the screenplay source](the-heir.fountain) as we develop it.
-
-We invite your feedback on both the story and the process!
