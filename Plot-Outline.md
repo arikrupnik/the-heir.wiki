@@ -42,12 +42,12 @@ BEN the buyer wants to buy some of Tom's antiques.
 Claire volunteers to accompany a silent 8mm film Tom shows.
 Manny wants to listen to Tom's vinyl.
 
-## 
+### 
 
 Tom's friendship with Claire grows, they play old video games together and model old-fashioned clothes for each other.
 It comes out that the piano represents more than an instrument or an heirloom to Claire. Through the piano, she hopes to recreate her late grandmother's fabulous lifestyle.
 
-## 
+### 
 
 Tom finds awards and citations, certificates of achievement.
 Tom finds role models, sources of pride and identity in these artifacts.
