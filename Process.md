@@ -1,4 +1,4 @@
-In addition to what we hope is a compelling story, the project is an experiment in applying collaborative, agile methodologies to film.
+In addition to what we hope is a compelling story, this project is an experiment in applying collaborative, agile methodologies to film.
 
 Agile is a common approach in software development but may be new to some filmmakers.
 The big ideas in Agile are around individuals, collaboration and espousing change.
