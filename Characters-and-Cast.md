@@ -1,4 +1,4 @@
-**Tom** the protagonist, 28.
+Dalton Elza stars as **Tom** the protagonist, 28.
 For three generations, Tom's relatives have been stuffing everything they didn't want to deal with into a storage unit.
 Now the sole rightful heir to this legacy, Tom must decide what to do about it.
 Tom refuses to take an easy way out: add to the pile, burn it, abandon it, etc.
