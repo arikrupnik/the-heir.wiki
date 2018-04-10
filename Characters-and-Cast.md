@@ -5,6 +5,8 @@ Tom refuses to take an easy way out: add to the pile, burn it, abandon it, etc.
 Instead, Tom sorts through the artifacts and pieces together a new, more authentic identity for himself.
 In the process, Tom makes friends, reconnects with extended family and becomes a more complete person.
 
+![Dalton Elza as Tom](dalton-elza-as-tom.jpg)
+
 <!--
 Along the way, Tom meets other tenants at the storage yard.
 Each of these characters has a different way of dealing with their baggage.
