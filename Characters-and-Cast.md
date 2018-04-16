@@ -17,14 +17,13 @@ Wants to be the life of the party.
 Initially envies Manny's easy-going, boundary-free antics.
 -->
 
-**Hannah Willard** stars as **Claire** the love interest, 25: girl-next-door--literally.
+Casting **Penny** the pianist, 25: girl-next-door--literally.
 Has the storage unit next to Tom's.
-Claire keeps her grandmother's grand piano in her unit.
+Penny keeps her grandmother's grand piano in her unit.
 She hopes one day to recapture the glamour of playing it for her guests.
 As part of her arc, Penny gives up on trying to recycle past generations' fabulous--and decides to make her own.
 For the grandma, the piano was a status symbol; it represented the leisure available to her family to learn and play music.
-Claire needs to find a modern-day equivalent to aspire to.  
-![Hannah Willard as CLaire](hannah-willard-as-claire.jpg)
+Penny needs to find a modern-day equivalent to aspire to.  
 
 **Tony Adams** as **Drake** the antagonist, 59: Tom's step-father.
 Has severe boundary issues.
