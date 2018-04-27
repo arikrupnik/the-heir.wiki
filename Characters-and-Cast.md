@@ -1,4 +1,4 @@
-**Dalton Elza** stars as **Tom** the protagonist, 28.
+**Dalton Elza** stars as **Howard** the heir, 28.
 For three generations, Tom's relatives have been stuffing everything they didn't want to deal with into a storage unit.
 Now the sole rightful heir to this legacy, Tom must decide what to do about it.
 Tom refuses to take an easy way out: add to the pile, burn it, abandon it, etc.
@@ -25,7 +25,7 @@ As part of her arc, Penny gives up on trying to recycle past generations' fabulo
 For the grandma, the piano was a status symbol; it represented the leisure available to her family to learn and play music.
 Penny needs to find a modern-day equivalent to aspire to.  
 
-**Tony Adams** as **Drake** the antagonist, 59: Tom's step-father.
+**Tony Adams** as **Frank** the step-father, 59: Howard's father figure.
 Has severe boundary issues.
 Peaked as a college quarterback who never went pro.
 Nothing happened in his life since, and is unlikely to happen ever again.
