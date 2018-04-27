@@ -47,7 +47,7 @@ As soon as he buys anything, it becomes worthless to him.
 So he buys more.  
 ![Jason Zimmerman as Ben](jason-zimmerman-as-ben.jpg)
 
-Casting **Anna** the amnesiac, 58: hates her baggage so much, she sets it on fire.
+**Mary Lou Anders** as **Anna** the amnesiac, 68: hates her baggage so much, she sets it on fire.
 Now she doesn't know who she is.
 Her unit is empty.
 She keeps paying rent on the unit and keeps coming back to it but cannot explain what for.
@@ -59,10 +59,10 @@ Manny may have sold it in the meantime.
 
 <!-- defaulter==deadbeat -->
 
-Casting **Harry** the hoarder, 43: never lets go of anything.
-His unit is full of old cereal boxes, old utility bills and old car parts.
-Maintaining his hoard is a full-time job.
-Harry has no room in his life for relationships or even for enjoying his stuff.
+**Cordelia Sands Carroll** as **Hannah** the hoarder, 62: never lets go of anything.
+Her unit is full of old cereal boxes, old utility bills and old car parts.
+Maintaining her hoard is a full-time job.
+Hannah has no room in her life for relationships or even for enjoying her stuff.
 
 <!--
 Harry is like a living Mad Tea Party from Alice in Wonderland.
