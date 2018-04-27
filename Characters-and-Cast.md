@@ -34,7 +34,7 @@ To fill his entire life with the little happy baggage he has, Drake exaggerates 
 One of his worries is that Tom might find evidence of this exaggeration in his storage unit.  
 ![Tony Adams as Drake](tony-adams-as-drake.jpg)
 
-**Spencer Kapral** as **Manny** the storage manager, 31: runs the yard for its absentee landlord.
+Casting **Manny** the storage manager, 31: runs the yard for its absentee landlord.
 Lives in a little room behind the office.
 He seems to be everywhere at the yard and simultaneously absent most of the time, like a ghost.
 On the side, Manny is growing weed in empty units; he siphons power off the grid for his hydroponics.
