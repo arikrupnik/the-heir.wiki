@@ -29,10 +29,10 @@ Penny needs to find a modern-day equivalent to aspire to.
 Has severe boundary issues.
 Peaked as a college quarterback who never went pro.
 Nothing happened in his life since, and is unlikely to happen ever again.
-Drake is willing to accept only happy baggage and ignores the disappointments.
-To fill his entire life with the little happy baggage he has, Drake exaggerates it.
+Frank is willing to accept only happy baggage and ignores the disappointments.
+To fill his entire life with the little happy baggage he has, Frank exaggerates it.
 One of his worries is that Tom might find evidence of this exaggeration in his storage unit.  
-![Tony Adams as Drake](tony-adams-as-drake.jpg)
+![Tony Adams as Frank](tony-adams-as-drake.jpg)
 
 Casting **Manny** the storage manager, 31: runs the yard for its absentee landlord.
 Lives in a little room behind the office.
