@@ -63,6 +63,7 @@ Manny may have sold it in the meantime.
 Her unit is full of old cereal boxes, old utility bills and old car parts.
 Maintaining her hoard is a full-time job.
 Hannah has no room in her life for relationships or even for enjoying her stuff.
+![Cordelia Sands Carroll as Hannah](cordelia-sands-as-hannah-the-hoarder.jpg)
 
 <!--
 Harry is like a living Mad Tea Party from Alice in Wonderland.
