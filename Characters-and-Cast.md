@@ -51,6 +51,7 @@ So he buys more.
 Now she doesn't know who she is.
 Her unit is empty.
 She keeps paying rent on the unit and keeps coming back to it but cannot explain what for.
+![Mary Lou Anders as Anna the Amnesiac](mary-lou-anders-as-anna-the-amnesiac.jpg)
 
 Casting **Dwight** the defaulter, 46: years behind on his rent.
 He's had a double lock on his unit so long, everyone assumed he abandoned it.
