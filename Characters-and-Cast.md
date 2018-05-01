@@ -50,7 +50,7 @@ So he buys more.
 **Mary Lou Anders** as **Anna** the amnesiac, 68: hates her baggage so much, she sets it on fire.
 Now she doesn't know who she is.
 Her unit is empty.
-She keeps paying rent on the unit and keeps coming back to it but cannot explain what for.
+She keeps paying rent on the unit and keeps coming back to it but cannot explain what for.  
 ![Mary Lou Anders as Anna the Amnesiac](mary-lou-anders-as-anna-the-amnesiac.jpg)
 
 Casting **Dwight** the defaulter, 46: years behind on his rent.
