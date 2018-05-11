@@ -1,6 +1,6 @@
 ## Open
 
-TOM BLANK, 28, opens the roll-up door to his father's old storage unit and surveys his inheritance with disdain.
+HOWARD BLANK, 28, opens the roll-up door to his father's old storage unit and surveys his inheritance with disdain.
 
 ## Act I: Pose the Question
 
