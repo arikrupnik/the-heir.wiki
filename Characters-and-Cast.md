@@ -1,14 +1,14 @@
 Casting **Howard** the heir, 28.
 For three generations, Howard's relatives have been stuffing everything they didn't want to deal with into a storage unit.
-Now the sole rightful heir to this legacy, Tom must decide what to do about it.
-Tom refuses to take an easy way out: add to the pile, burn it, abandon it, etc.
-Instead, Tom sorts through the artifacts and pieces together a new, more authentic identity for himself.
-In the process, Tom makes friends, reconnects with extended family and becomes a more complete person.  
+Now the sole rightful heir to this legacy, Howard must decide what to do about it.
+Howard refuses to take an easy way out: add to the pile, burn it, abandon it, etc.
+Instead, Howard sorts through the artifacts and pieces together a new, more authentic identity for himself.
+In the process, Howard makes friends, reconnects with extended family and becomes a more complete person.  
 
 <!--
-Along the way, Tom meets other tenants at the storage yard.
+Along the way, Howard meets other tenants at the storage yard.
 Each of these characters has a different way of dealing with their baggage.
-In a way, each represents alternatives available to Tom, and shows what happens if Tom takes that path.
+In a way, each represents alternatives available to Howard, and shows what happens if Howard takes that path.
 -->
 <!--
 Doesn't (want to) fit in boxes - yet here he is sorting though one.
@@ -17,7 +17,7 @@ Initially envies Manny's easy-going, boundary-free antics.
 -->
 
 **Victoria Valentine** as **Penny** the pianist, 25: girl-next-door--literally.
-Has the storage unit next to Tom's.
+Has the storage unit next to Howard's.
 Penny keeps her grandmother's grand piano in her unit.
 She hopes one day to recapture the glamour of playing it for her guests.
 As part of her arc, Penny gives up on trying to recycle past generations' fabulous--and decides to make her own.
@@ -31,7 +31,7 @@ Peaked as a college quarterback who never went pro.
 Nothing happened in his life since, and is unlikely to happen ever again.
 Frank is willing to accept only happy baggage and ignores the disappointments.
 To fill his entire life with the little happy baggage he has, Frank exaggerates it.
-One of his worries is that Tom might find evidence of this exaggeration in his storage unit.  
+One of his worries is that Howard might find evidence of this exaggeration in his storage unit.  
 ![Tony Adams as Frank](tony-adams-as-drake.jpg)
 
 Casting **Manny** the storage manager, 31: runs the yard for its absentee landlord.
