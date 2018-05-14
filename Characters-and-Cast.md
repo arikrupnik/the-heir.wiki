@@ -1,5 +1,5 @@
 Casting **Howard** the heir, 28.
-For three generations, Tom's relatives have been stuffing everything they didn't want to deal with into a storage unit.
+For three generations, Howard's relatives have been stuffing everything they didn't want to deal with into a storage unit.
 Now the sole rightful heir to this legacy, Tom must decide what to do about it.
 Tom refuses to take an easy way out: add to the pile, burn it, abandon it, etc.
 Instead, Tom sorts through the artifacts and pieces together a new, more authentic identity for himself.
