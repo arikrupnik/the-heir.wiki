@@ -16,13 +16,14 @@ Wants to be the life of the party.
 Initially envies Manny's easy-going, boundary-free antics.
 -->
 
-Casting **Penny** the pianist, 25: girl-next-door--literally.
+**Victoria Valentine** as **Penny** the pianist, 25: girl-next-door--literally.
 Has the storage unit next to Tom's.
 Penny keeps her grandmother's grand piano in her unit.
 She hopes one day to recapture the glamour of playing it for her guests.
 As part of her arc, Penny gives up on trying to recycle past generations' fabulous--and decides to make her own.
 For the grandma, the piano was a status symbol; it represented the leisure available to her family to learn and play music.
 Penny needs to find a modern-day equivalent to aspire to.  
+![Victoria Valentine as Penny the Pianist](victoria-valentine-as-penny-the-pianist.jpg)
 
 **Tony Adams** as **Frank** the step-father, 59: Howard's father figure.
 Has severe boundary issues.
