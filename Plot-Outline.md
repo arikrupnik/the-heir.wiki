@@ -1,11 +1,11 @@
 ## Open
 
-TOM BLANK, 28, opens the roll-up door to his father's old storage unit and surveys his inheritance with disdain.
+HOWARD BLANK, 28, opens the roll-up door to his father's old storage unit and surveys his inheritance with disdain.
 
 ## Act I: Pose the Question
 
 First thing Howard finds is one of his old toys. He gives it away to another tenant's child.
-Howard's next-unit neighbor CLAIRE, 25, sees the exchange and finds Howard's gesture adorable.
+Howard's next-unit neighbor PENNY, 25, sees the exchange and finds Howard's gesture adorable.
 Howard and Penny develop a friendly conversation.
 Howard is here to sort through whatever issues his family stuffed into his unit.
 Penny is storing her grandmother's old baby grand piano.
