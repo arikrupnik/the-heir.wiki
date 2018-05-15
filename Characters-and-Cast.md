@@ -25,14 +25,15 @@ For the grandma, the piano was a status symbol; it represented the leisure avail
 Penny needs to find a modern-day equivalent to aspire to.  
 ![Victoria Valentine as Penny the Pianist](victoria-valentine-as-penny-the-pianist.jpg)
 
-**Tony Adams** as **Frank** the step-father, 59: Howard's father figure.
+**Joel Foxx** as **Frank** the step-father, 59: Howard's father figure.
 Has severe boundary issues.
 Peaked as a college quarterback who never went pro.
 Nothing happened in his life since, and is unlikely to happen ever again.
 Frank is willing to accept only happy baggage and ignores the disappointments.
 To fill his entire life with the little happy baggage he has, Frank exaggerates it.
 One of his worries is that Howard might find evidence of this exaggeration in his storage unit.  
-![Tony Adams as Frank](tony-adams-as-drake.jpg)
+![Joel Foxx as Frank the Father Figure](joel-foxx-as-frank-the-father-figure.jpg)
+
 
 Casting **Manny** the storage manager, 31: runs the yard for its absentee landlord.
 Lives in a little room behind the office.
@@ -53,10 +54,12 @@ Her unit is empty.
 She keeps paying rent on the unit and keeps coming back to it but cannot explain what for.  
 ![Mary Lou Anders as Anna the Amnesiac](mary-lou-anders-as-anna-the-amnesiac.jpg)
 
-Casting **Dwight** the defaulter, 46: years behind on his rent.
+**Patrick Heraghty** as **Dwight** the defaulter, 54: makes his problems other people's.
+Dwight thinks he will live forever, so he can defer decisions indefinitely.
+Dwight is years behind on his rent.
 He's had a double lock on his unit so long, everyone assumed he abandoned it.
-Now that the yard is closing, Dwight shows up and tries to haggle his stuff back.
-Manny may have sold it in the meantime.
+Now that the yard is closing, Dwight shows up and tries to haggle his stuff back.  
+![Patrick Heraghty as Dwight the Defaulter](patrick-heraghty-as-dwight-the-defaulter.jpg)
 
 <!-- defaulter==deadbeat -->
 
@@ -64,12 +67,17 @@ Manny may have sold it in the meantime.
 Her unit is full of old cereal boxes, old utility bills and old car parts.
 Maintaining her hoard is a full-time job.
 Hannah has no room in her life for relationships or even for enjoying her stuff.
-![Cordelia Sands Carroll as Hannah](cordelia-sands-as-hannah-the-hoarder.jpg)
+![Cordelia Sands Carroll as Hannah the Hoarder](cordelia-sands-as-hannah-the-hoarder.jpg)
 
 <!--
-Harry is like a living Mad Tea Party from Alice in Wonderland.
-Every time his unit gets full, he moves to a larger one.
-Having to leave this facility is an excuse for Harry to rent bigger unit somewhere else.
+Hannah is like a living Mad Tea Party from Alice in Wonderland.
+Every time her unit gets full, she moves to a larger one.
+Having to leave this facility is an excuse for Hannah to rent bigger unit somewhere else.
 -->
 
-
+**Jeanne Harris** as **Beverly** the biker, 59: takes in other people's problems.
+Beverly stores project motorcycles in various states of disrepair.
+Each belongs to a different ex-boyfriend.
+She keeps paying rent on these bikes long after their owners abandoned them and her.
+She keeps them out of a combination of guilt and hope that the owners return one day to restore the bikes and the relationship.  
+![Jeanne Harris as Beverly the Biker](jeanne-harris-as-beverly-the-biker.jpg)
