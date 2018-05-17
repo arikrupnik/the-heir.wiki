@@ -1,3 +1,5 @@
+
+
 ## Open
 
 HOWARD BLANK, 28, opens the roll-up door to his father's old storage unit and surveys his inheritance with disdain.
@@ -9,14 +11,13 @@ Howard's next-unit neighbor PENNY, 25, sees the exchange and finds Howard's gest
 Howard and Penny develop a friendly conversation.
 Howard is here to sort through whatever issues his family stuffed into his unit.
 Penny is storing her grandmother's old baby grand piano.
-Storage yard manager MANNY, 31, barges in on their moment, insisting that _he_ introduce Howard to Penny and other tenants.
 
 ### 
 
-Howard's step-father DRAKE, 59, arrives to collect what he claims is his property from the unit.
-When Howard tries to protest, Drake berates Howard's immaturity. He won't listen to anyone wearing skinny jeans and a beanie hat.
-Drake forces his way into Howard's unit, but can't find what he's looking for.
-Howard doesn't know if any of Drake's stuff is in his unit.
+Howard's step-father FRANK, 59, arrives to collect what he claims is his property from the unit.
+When Howard tries to protest, Frank berates Howard's immaturity. He won't listen to anyone wearing skinny jeans and a beanie hat.
+Frank forces his way into Howard's unit, but can't find what he's looking for.
+Howard doesn't know if any of Frank's stuff is in his unit.
 Howard doesn't know if any of his own stuff is in his unit.
 Howard is afraid to know what's in his unit.
 
@@ -29,7 +30,7 @@ And if he keeps it, will it crush him?
 
 ## Plot Point
 
-Manny announces pending closure and demolition of the yard.
+Storage yard manager MANNY, 65, announces pending closure and demolition of the yard.
 Tenants have thirty days to vacate.
 Howard must decide what he does with his inheritance.
 
@@ -63,7 +64,7 @@ As the shared wall thud-thuds, an anatomical skeleton spills out of a cabinet in
 ## Act IIb: Stuff Gets Real
 
 Howard keeps digging through the storage unit.
-He finds arrest records, ER admission records, divorce papers.
+Frank shows up and undoes Howard's progress by stuffing more junk in the space Howard has cleared.
 In his frustration, Howard wants to burn the entire contents of his unit.
 Manny introduces him to ANNA the Amnesiac who did just that--and now she doesn't know who she is.
 Howard meets other tenants who can't handle their baggage.
@@ -87,7 +88,7 @@ Howard sets aside a box for objects he wants to keep.
 He gets a dumpster for the things he wants to discard, a scanning service to digitize photos, a box that's going to Goodwill, etc.
 Some of the objects belong to other family members.
 Now that he understands his family tree, Howard can reach out to his relatives to reunite them with their possessions.
-Howard finds Drake's old trophies--smaller and fewer than Drake described them--and invites Drake to pick them up.
+Howard finds Frank's old trophies--smaller and fewer than Frank described them--and invites Frank to pick them up.
 Howard invites everyone to come "over the long weekend."
 
 ## Plot Point
@@ -109,11 +110,11 @@ A Goodwill truck pulls in to pick up Penny's piano. She is letting go of her gra
 
 ### 
 
-Drake shows up, apprehensive of the invitation.
+Frank shows up, apprehensive of the invitation.
 Howard is on his turf, surrounded by people who respect him.
-Drake braces for a confrontation.
-The bigger man now, Howard gives Drake his trophies in a large, opaque container--only they two know how empty it is.
-Drake knows the game is up--he's never getting another rise out of Howard. In fact, this may be their last encounter.
+Frank braces for a confrontation.
+The bigger man now, Howard gives Frank his trophies in a large, opaque container--only they two know how empty it is.
+Frank knows the game is up--he's never getting another rise out of Howard. In fact, this may be their last encounter.
 
 ### 
 
