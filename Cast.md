@@ -1,18 +1,17 @@
+**Rane Jameson** as **Howard** the heir  
+![Rane Jameson as Howard the Heir](rane-jameson-as-howard-the-heir.jpg)
+
 **Victoria Valentine** as **Penny** the pianist  
 ![Victoria Valentine as Penny the Pianist](victoria-valentine-as-penny-the-pianist.jpg)
 
-**Joel Foxx** as **Frank** the step-father  
-![Joel Foxx as Frank the Father Figure](joel-foxx-as-frank-the-father-figure.jpg)
+**Patrick Heraghty** as **Frank** the step-father  
+![Patrick Heraghty as Frank the Father Figure](patrick-heraghty-as-frank-the-step-father.jpg)
 
 **Jason Zimmerman** as **Ben** the buyer  
-![Jason Zimmerman as Ben](jason-zimmerman-as-ben.jpg)
+![Jason Zimmerman as Ben the Buyer](jason-zimmerman-as-ben.jpg)
 
 **Mary Lou Anders** as **Anna** the amnesiac  
 ![Mary Lou Anders as Anna the Amnesiac](mary-lou-anders-as-anna-the-amnesiac.jpg)
-
-**Patrick Heraghty** as **Dwight** the defaulter  
-![Patrick Heraghty as Dwight the Defaulter](patrick-heraghty-as-dwight-the-defaulter.jpg)
-<!-- defaulter==deadbeat -->
 
 **Cordelia Sands Carroll** as **Hannah** the hoarder  
 ![Cordelia Sands Carroll as Hannah the Hoarder](cordelia-sands-as-hannah-the-hoarder.jpg)
