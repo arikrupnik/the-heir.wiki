@@ -1,4 +1,4 @@
-## Inheriting a storage unit full of family heirlooms forces an estranged son to confront his place in the family.
+## He's running from responsibility. She's saving the world. They have thirty days to deal with what their families left in store for them.
 
 ![A Still from The Heir](https://github.com/arikrupnik/the-heir/raw/master/the-heir.jpg)
 

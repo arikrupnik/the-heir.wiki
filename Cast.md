@@ -16,5 +16,5 @@
 **Cordelia Sands Carroll** as **Hannah** the hoarder  
 ![Cordelia Sands Carroll as Hannah the Hoarder](cordelia-sands-as-hannah-the-hoarder.jpg)
 
-**Jeanne Harris** as **Beverly** the biker  
-![Jeanne Harris as Beverly the Biker](jeanne-harris-as-beverly-the-biker.jpg)
+**Jeanne Harris** as **Cindy** the custodian  
+![Jeanne Harris as Cindy the Custodian](jeanne-harris-as-cindy-the-custodian.jpg)
